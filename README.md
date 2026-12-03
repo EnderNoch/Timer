@@ -165,6 +165,8 @@ Made by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · part of
 
 ## Po polsku
 
+*[In English above.](#user-content-timer)*
+
 Timer na macOS: duża tarcza odliczająca, alarm z własnym dźwiękiem, zapisane
 czasy i czas w pasku menu. Jedno okno i żadnych ustawień, które daje system.
 
