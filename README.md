@@ -1,6 +1,6 @@
 # Timer
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 A timer for macOS: a big countdown dial, an alarm from the system's ringtones,
 saved times, and the time in the menu bar. One window, and none of the settings
